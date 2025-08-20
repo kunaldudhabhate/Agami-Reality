@@ -1,0 +1,1487 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+  <!-- Google Tag Manager -->
+  <!--<script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({
+        'gtm.start': new Date().getTime(),
+        event: 'gtm.js'
+      });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l != 'dataLayer' ? '&l=' + l : '';
+      j.async = true;
+      j.src =
+        'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-PR48PP7'); 
+  </script>-->
+  <!-- End Google Tag Manager -->
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1704524883422174');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1704524883422174&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-NX9L2R43');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Google Tag Manager -->
+  <script>(function (w, d, s, l, i) {
+      w[l] = w[l] || []; w[l].push({
+        'gtm.start':
+          new Date().getTime(), event: 'gtm.js'
+      }); var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+          'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+    })(window, document, 'script', 'dataLayer', 'GTM-WJKBK4FR');</script>
+  <!-- End Google Tag Manager -->
+
+  <script type="text/javascript">
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments) };
+      t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "pq4kkpb8k0");
+  </script>
+
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animate.css">
+  <link rel="stylesheet" href="css/fontawesome.min.css">
+  <link rel="stylesheet" href="css/testimonial.css">
+  <link rel="stylesheet" href="css/jquery.fancybox.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.2/tiny-slider.css">
+
+  <style>
+    .login-popup {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1099;
+      background-color: rgba(0, 0, 0, 0.6);
+      visibility: hidden;
+      opacity: 0;
+      transition: all 1s ease;
+    }
+
+    .login-popup.show {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .login-popup .box {
+      /* background-color: #ffffff; */
+      width: 1200px;
+      height: 600px;
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      display: flex;
+      flex-wrap: wrap;
+      opacity: 0;
+      margin-left: 50px;
+      transition: all 1s ease;
+
+    }
+
+    .login-popup.show .box {
+      opacity: 1;
+      margin-left: 0;
+      border-radius: 8px;
+    }
+
+    .login-popup .box .img-area {
+      flex: 0 0 50%;
+      max-width: 50%;
+      position: relative;
+      overflow: hidden;
+      padding: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .login-popup .box .img-area h1 {
+      font-size: 30px;
+    }
+
+    .login-popup .box .img-area .img {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+
+      background-size: cover;
+      background-position: center;
+      animation: zoomInOut 7s linear infinite;
+      z-index: -1;
+
+    }
+
+    @keyframes zoomInOut {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.1);
+      }
+    }
+
+    .login-popup .box .form {
+      flex: 0 0 100%;
+      max-width: 100%;
+      padding: 40px 30px;
+
+    }
+
+    .login-popup .box .form h1 {
+      color: #000000;
+      font-size: 30px;
+      margin: 0 0 30px;
+    }
+
+    .login-popup .box .form .form-control {
+      height: 45px;
+      margin-bottom: 20px;
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid #cccccc;
+      font-size: 15px;
+      color: #000000;
+    }
+
+    .login-popup .box .form .form-control:focus {
+      outline: none;
+    }
+
+    .login-popup .box .form label {
+      font-size: 15px;
+      color: #555555;
+    }
+
+    .login-popup .box .form .btn {
+      width: 25%;
+      margin-top: 257px;
+      margin-left: 7%;
+      height: 38px;
+      border: none;
+      border-radius: 15px;
+      font-size: 15px;
+      text-transform: uppercase;
+      color: #ffffff;
+      cursor: pointer;
+      background: #0b21ab;
+      padding: 7px 0;
+
+      font-weight: bold;
+      font-stretch: normal;
+      font-style: normal;
+      line-height: normal;
+      letter-spacing: normal;
+      color: #fff;
+      text-transform: uppercase;
+    }
+
+    .login-popup .box .form .btn:focus {
+      outline: none;
+    }
+
+    .login-popup .box .form .btn:hover {
+      background: #bc3f06;
+      color: #ffffff;
+    }
+
+    .login-popup .box .form .btn:active {
+      box-shadow:
+        7px 6px 28px 1px rgba(0, 0, 0, 0.24);
+      transform: translateY(4px);
+      /* Moving button 4px to y-axis */
+    }
+
+    .login-popup .close {
+      /* position: absolute;
+      right: 12px;
+      top: 6px; */
+      font-size: 30px;
+      cursor: pointer;
+      transition: transform .7s ease-in-out;
+      font-weight: 300;
+      line-height: 1;
+      color: #fff;
+      text-shadow: 0 0px 0 #fff;
+      z-index: 1200;
+      opacity: 1;
+    }
+
+
+    .artback {
+      background-image: url('images2/popup-new.png');
+      background-size: cover;
+      background-repeat: round;
+      cursor: pointer;
+      width: 100%;
+      height: 100%;
+    }
+
+    .bottom-box {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      background: white;
+      display: flex;
+      align-items: center;
+      padding: 32px;
+      justify-content: space-between;
+      border-bottom-left-radius: 8px;
+      border-bottom-right-radius: 8px;
+    }
+
+    .pop-sub {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: -1%;
+      color: #9C9C9C;
+      margin: 0;
+    }
+
+    .pop-title {
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 34px;
+      letter-spacing: -1%;
+      color: #262626;
+      margin: 0;
+    }
+
+    .pop-rig {
+      font-weight: 400;
+      font-size: 24px;
+      line-height: 34px;
+      letter-spacing: -1%;
+      text-align: right;
+      color: #606060;
+      margin: 0;
+    }
+
+    .right-pop-bottom {
+      width: 520px;
+    }
+
+    .upper-popup {
+      z-index: 1000;
+      display: flex;
+      width: 100%;
+      justify-content: space-between;
+      padding: 32px;
+    }
+
+    .popup-logo {
+      font-size: 21px;
+      color: #fff;
+    }
+
+    .popup-overlay {
+      background: rgba(0, 0, 0, 0.5);
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1200;
+    }
+
+    .popup-container {
+      max-width: 750px;
+      width: 90%;
+      position: relative;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+    .redirect{
+      text-decoration: none !important;
+    }
+    .popup-header {
+      display: flex;
+      justify-content: space-between;
+      padding: 32px;
+      background: transparent;
+      position: absolute;
+      width: 100%;
+    }
+
+    .popup-image {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .popup-details {
+      background: white;
+      padding: 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0;
+    }
+
+    .popup-details h2 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .popup-button {
+      margin: 0;
+      max-width: 530px;
+      font-weight: 400;
+      font-size: 21px;
+      line-height: 34px;
+      letter-spacing: -1%;
+      text-align: right;
+      color: #606060;
+    }
+
+    .lt-pop-bottom-sub {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: -1%;
+      color: #9C9C9C;
+      margin: 0;
+    }
+
+    .lt-pop-bottom-title {
+      font-weight: 400;
+      font-size: 21px;
+      line-height: 34px;
+      letter-spacing: -1%;
+      color: #262626;
+      margin: 0;
+    }
+
+    .mob-col-logo {
+      color: white;
+    }
+    .popup-logo p{
+      margin: 0;
+    }
+
+
+    @media (max-width: 767px) {
+
+      .login-popup .close {
+        /* position: absolute;
+        right: 36px;
+        top: 6px; */
+        font-size: 30px;
+        cursor: pointer;
+        transition: transform .7s ease-in-out;
+        /* font-weight: 500; */
+        line-height: 1;
+        color: #fff;
+        text-shadow: 0 0px 0 #fff;
+        z-index: 1200;
+        opacity: 1;
+      }
+
+      .login-popup .box {
+        width: calc(80% - 0px);
+        height: 112vw;
+      }
+
+      .login-popup .box .img-area {
+        display: none;
+      }
+
+      .login-popup .box .form {
+        flex: 0 0 100%;
+        max-width: 100%;
+      }
+
+      .artback {
+        background-image: url('images2/mobile-popup.png');
+      }
+
+      /* .login-popup .box{
+      height: 525px;
+    } */
+      .login-popup .box .form .btn {
+        width: 60%;
+        margin-top: 89vw;
+        margin-left: 21%;
+      }
+
+      /* my style start  */
+      .popup-details {
+        flex-direction: column;
+        align-items: self-start;
+        justify-content: normal;
+        padding: 16px;
+        gap: 24px;
+      }
+
+      .popup-button {
+        max-width: 450px;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 22px;
+        letter-spacing: -1%;
+        text-align: left;
+      }
+
+      .lt-pop-bottom-sub {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        letter-spacing: -1%;
+      }
+
+      .lt-pop-bottom-title {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 22px;
+        letter-spacing: -1%;
+      }
+
+      .popup-logo {
+        color: #a69b92;
+        font-size: 20px;
+        line-height: 32.4px;
+      }
+
+      .mob-col-logo {
+        color: #635d57;
+      }
+
+      .login-popup .close {
+        color: #635D57;
+      }
+
+      .popup-header {
+        padding: 16px;
+        padding-bottom: 20px;
+        background: white;
+      }
+      .popup-image{
+        height: 250px;
+      }
+    }
+  </style>
+
+  <title>Agami-Realty</title>
+
+
+
+</head>
+
+<body>
+
+  <!-- Google Tag Manager (noscript) -->
+  <!--<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PR48PP7" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>-->
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NX9L2R43" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WJKBK4FR" height="0" width="0"
+      style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+
+  <nav class="navbar navbar-expand-md navbar-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="images/logo2.png"></a>
+
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample02"
+        aria-controls="navbarsExample02" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsExample02">
+        <ul class="navbar-nav ml-auto">
+
+          <li class="nav-item active">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false"> About Us</a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <a class="dropdown-item" href="what-we-do.html">What We Do</a>
+              <a class="dropdown-item" href="approach.html">Our Approach</a>
+              <a class="dropdown-item" href="team.html">Our Team</a>
+
+            </div>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown1" role="button" data-toggle="dropdown"
+              aria-haspopup="true" aria-expanded="false"> Projects</a>
+            <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <a class="dropdown-item" href="ongoing-projects.html">Ongoing</a>
+              <a class="dropdown-item" href="upcomings-projects.html">Upcoming</a>
+              <a class="dropdown-item" href="completed-projects.html">Completed</a>
+            </div>
+          </li>
+
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Reach Us</a>
+          </li>
+
+          <li class="nav-item number-link">
+            <a class="nav-link " href="tel:+918147153555">8147153555</a>
+          </li>
+
+
+
+          <li class="nav-item pl-3">
+            <a href="contact.html#form_container" class="btn btn-sm btn-primary rounded-pill">Enquire Now</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero section -->
+  <section class="hero-section d-none d-md-block">
+    <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#carouselExampleCaptions" data-slide-to="0" class="active"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="3"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="4"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="5"></li>
+      </ol>
+      <div class="carousel-inner">
+
+
+        <div class="carousel-item active">
+          <div class=""></div>
+          <a href="https://agamirealty.com/agamieternity/" target="_blank">
+            <img src="images2/agami-eternity-desktop-banner-new.webp" class="d-block w-100" alt="...">
+          </a>
+          <div class="carousel-caption d-none d-md-block">
+            <!-- <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Codename <br> Artclave
+            </h5>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">Welcome to Codename Artclave
+            </p> -->
+
+            <!-- <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">PMAY Scheme
+              Subsidy up to Rs 2.67 Lacs*<br></p> -->
+            <!-- <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">
+              <a href="https://agamiartclave.com/" target="blank" class="btn btn-primary">Learn more</a>
+            </p> -->
+
+          </div>
+        </div>
+
+
+        <div class="carousel-item " data-interval="10000">
+          <div class="second-text-wrap wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">
+            <p style="border-bottom: thin solid #000; padding-bottom: 20px;">Looking to<br> Re-develop your<br> society
+            </p>
+            <p>Looking for<br>a home?</p>
+            <a class="btn btn-primary" data-fancybox data-src="#hidden-content"
+              href="contact.html#form_container">Enquire Now</a>
+          </div>
+
+          <div class="css-shapes-preview"></div>
+          <div class="overlay-green"></div>
+          <img src="images/slide/slide_1_1.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+
+
+
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">A legacy of 50 years<br> of building
+              homes</h5>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">Crafting sustainable and smart homes to
+              cater to every need of the residents.</p>
+          </div>
+
+
+
+
+        </div>
+
+        <div class="carousel-item">
+          <div class="overlay-blue"></div>
+          <img src="images/slide/sapphire-banner.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Agami Sapphire</h5>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">1 & 2 BHK Smart Homes
+              Starting at Rs 21.5 Lakhs*
+            </p>
+
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">PMAY Scheme
+              Subsidy up to Rs 2.67 Lacs*<br></p>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">
+              <a href="http://www.agamisapphire.com/" target="blank" class="btn btn-primary">Learn more</a>
+            </p>
+
+          </div>
+        </div>
+
+
+
+        <div class="carousel-item">
+          <div class="overlay-blue"></div>
+          <img src="images/slide/infinity_4.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <p> </p>
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s"><img class="img-fluid"
+                src="images/infinity-logo.png" alt="" class=""></h5>
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Where living is <br>at its maximum
+            </h5>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">1 & 2 BHK starting @ Rs 22.5 Lakhs
+            </p>
+
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">
+              <a href="https://agamiinfinitypark.com/" target="blank" class="btn btn-primary">Learn more</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="overlay-green-light"></div>
+          <img src="images/slide/slide_3.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Building the homes <br>of tomorrow,
+              today
+            </h5>
+            <p>
+            <ul class="text-left wow fadeInUp" style="font-size: 20px" data-wow -duration="2s" data-wow-delay="0.5s">
+              <li>Thoughfully Designed</li>
+              <li>Smart Space Utilization</li>
+              <li>Sustainable Design</li>
+            </ul>
+
+            </p>
+
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class=""></div>
+          <img src="images/slide/Final_Agami_IFC_Web_Banner_1920.720-01.png" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <!-- <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Codename <br> Artclave
+            </h5>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">Welcome to Codename Artclave
+            </p> -->
+
+            <!-- <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">PMAY Scheme
+              Subsidy up to Rs 2.67 Lacs*<br></p> -->
+            <!-- <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">
+              <a href="https://agamiartclave.com/" target="blank" class="btn btn-primary">Learn more</a>
+            </p> -->
+
+          </div>
+        </div>
+
+
+      </div>
+      <a class="carousel-control-prev" href="#carouselExampleCaptions" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="carousel-control-next" href="#carouselExampleCaptions" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+  </section>
+  <!-- Hero section end -->
+
+
+  <!---Mobile-Slider--->
+
+  <section id="Mobile-Slider" class="hero-section d-block d-md-none">
+    <div id="carouselExampleCaptions1" class="carousel slide carousel-fade" data-ride="carousel">
+      <ol class="carousel-indicators">
+        <li data-target="#carouselExampleCaptions" data-slide-to="0" class="active"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="1"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="2"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="3"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="4"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="5"></li>
+        <li data-target="#carouselExampleCaptions" data-slide-to="6"></li>
+      </ol>
+      <div class="carousel-inner">
+
+
+        <div class="carousel-item active">
+          <div class=""></div>
+          <a href="https://agamieternity.com/" target="_blank">
+            <img src="images2/agami-eternity-mobile-banner-new.webp" class="d-block w-100" alt="..."> </a>
+          <!-- <div class="carousel-caption ">
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">Welcome to
+            </p>
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s" style="margin-top: -15px;">Codename
+              Artclave
+            </h5>
+
+             <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">PMAY Scheme
+              Subsidy up to Rs 2.67 Lacs*<br></p> 
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">
+              <a href="https://agamiartclave.com/" target="blank" class="btn btn-primary">Learn more</a>
+            </p>
+
+          </div> -->
+        </div>
+
+
+        <div class="carousel-item" data-interval="10000">
+          <div class="overlay-blue"></div>
+          <div class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">
+            <div class="carousel-caption ">
+              <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">A legacy of 50 years of building
+                homes</h5>
+              <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">Crafting sustainable and smart homes
+                to cater to every need of the residents.</p>
+            </div>
+          </div>
+
+          <div class="css-shapes-preview"></div>
+          <div class="overlay-green"></div>
+          <img src="images/slide/mobile/slide-1.jpg" class="d-block w-100" alt="...">
+
+        </div>
+
+        <div class="carousel-item" data-interval="10000">
+          <div class="overlay-blue"></div>
+          <div class="second-text-wrap wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">
+            <p style="border-bottom: thin solid #000; padding-bottom: 20px;">Looking to<br> Re-develop your<br> society
+            </p>
+            <p>Looking for<br>a home?</p>
+            <a class="btn btn-primary" data-fancybox data-src="#hidden-content"
+              href="contact.html#form_container">Enquire Now</a>
+          </div>
+
+          <div class="css-shapes-preview"></div>
+          <div class="overlay-green"></div>
+          <img src="images/slide/mobile/slide-1.jpg" class="d-block w-100" alt="...">
+
+        </div>
+
+
+        <div class="carousel-item">
+          <div class="overlay-blue"></div>
+          <img src="images/slide/mobile/sapphire.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption ">
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Agami Sapphire</h5>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">1 & 2 BHK Smart Homes
+              Starting at Rs 21 Lakhs*
+            </p>
+
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">PMAY Scheme
+              Subsidy up to Rs 2.67 Lacs*<br></p>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">
+              <a href="http://www.agamisapphire.com/" target="blank" class="btn btn-primary">Learn more</a>
+            </p>
+
+          </div>
+        </div>
+
+
+
+        <div class="carousel-item">
+          <div class="overlay-blue"></div>
+          <img src="images/slide/mobile/infinity.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption">
+            <p> </p>
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s"><img class="img-fluid"
+                src="images/infinity-logo.png" alt="" class=""></h5>
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Where living is <br>at its maximum
+            </h5>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">1 & 2 BHK starting @ Rs 22.5 Lakhs
+            </p>
+
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">
+              <a href="https://agamiinfinitypark.com/" target="blank" class="btn btn-primary">Learn more</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="overlay-green-light"></div>
+          <img src="images/slide/mobile/slider-4.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption ">
+            <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Building the homes <br>of tomorrow,
+              today
+            </h5>
+            <p>
+            <ul class="text-left wow fadeInUp" style="font-size: 20px" data-wow -duration="2s" data-wow-delay="0.5s">
+              <li>Thoughfully Designed</li>
+              <li>Smart Space Utilization</li>
+              <li>Sustainable Design</li>
+            </ul>
+
+            </p>
+
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class=""></div>
+          <img src="images/slide/Final_Agami_IFC_Web_Banner_1-01.png" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <!-- <h5 class="wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">Codename <br> Artclave
+            </h5>
+            <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">Welcome to Codename Artclave
+            </p> -->
+
+            <!-- <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">PMAY Scheme
+              Subsidy up to Rs 2.67 Lacs*<br></p> -->
+            <!-- <p class="wow fadeInUp" data-wow-duration="2s" data-wow-delay="0.5s">
+              <a href="https://agamiartclave.com/" target="blank" class="btn btn-primary">Learn more</a>
+            </p> -->
+
+          </div>
+        </div>
+
+
+      </div>
+      <a class="carousel-control-prev" href="#carouselExampleCaptions1" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+      </a>
+      <a class="carousel-control-next" href="#carouselExampleCaptions1" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+      </a>
+    </div>
+  </section>
+  <!-- Hero section end -->
+  <!--mobiler-Slider--End-->
+
+  <section style="padding-bottom: 50px; background-color: #f7f7f7">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="card-group col-style">
+          <div class="card col-a-bg">
+            <div class="card-body">
+              <h5 class="card-title">Open plot projects</h5>
+              <p class="card-text">29</p>
+
+            </div>
+          </div>
+          <div class="card col-b-bg">
+            <div class="card-body">
+              <h5 class="card-title">Redevelopment projects</h5>
+              <p class="card-text">21</p>
+
+            </div>
+          </div>
+          <div class="card col-c-bg">
+            <div class="card-body">
+              <h5 class="card-title">DM<br>projects</h5>
+              <p class="card-text">8</p>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-12">
+          *Projects include completed, under construction and in- hand.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--   <section>
+      <div class="container">
+         <div class="row top-box">
+          <div class="col-sm-4">
+            <div class="card h-100">
+              <div class="card-body">
+            <h5 class="card-title">Nos. of projects<br>on <span>open plots</span></h5>
+                <p class="card-text">
+                   <ul class="list-group-item border-0 tick-mark">
+                    <li>Completed 25</li>
+                    <li>Under construction 1</li>
+                    <li>In hand 3</li>
+                </ul>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-4">
+            <div class="card h-100">
+              <div class="card-body">
+              <h5 class="card-title">Nos. of society<br><span>redevelopment</span> projects</h5>
+                <p class="card-text">
+                  <ul class="list-group-item border-0 tick-mark">
+                    <li>Completed 11</li>
+                    <li>Under construction 4</li>
+                    <li>In hand 6</li>
+                </ul>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-4">
+            <div class="card h-100">
+              <div class="card-body">
+             <h5 class="card-title">Nos. of society<br>under <span>DM Model</span></h5>
+                <p class="card-text">
+                   <ul class="list-group-item border-0 tick-mark">
+                    <li>Completed 0</li>
+                    <li>Under construction 0</li>
+                    <li>In hand 8</li>
+                </ul>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section> -->
+
+  <!-- Approach Section start -->
+  <section class="apro-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 wow fadeInUp text-title-left" data-wow-duration="1s" data-wow-delay="0.5s">
+          <h3>Agami’s approach to <span>lifecycle affordability</span></h3>
+        </div>
+      </div>
+
+      <div class="row mt-5">
+        <div class="col-md-3 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
+          <h4>Total<br>Sustainability</h4>
+          <p>Implementation of energy saving tools, recycling of grey water and waste.</p>
+          <span class="learn-more"> <a href="approach.html">learn more...</a></span>
+        </div>
+
+        <div class="col-md-3 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s">
+          <h4>Smart & <br>Digitally Enabled</h4>
+          <p>Creating secure environment by enabling community automation through app.</p>
+          <span class="learn-more"><a href="approach.html">learn more...</a></span>
+        </div>
+
+        <div class="col-md-3 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.4s">
+          <h4>Construction<br>Technology</h4>
+          <p>Use of technologies which will reduce delivery time and lower maintenance costs.</p>
+          <span class="learn-more"><a href="approach.html">learn more...</a></span>
+        </div>
+
+        <div class="col-md-3 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">
+          <h4>Innovation in<br>Service Delivery</h4>
+          <p>Developing service levels in a way which that are useful and cost effective for residents.</p>
+          <span class="learn-more"><a href="approach.html">learn more...</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Approach Section End -->
+
+
+  <section class="about-sec">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-5 mb-4 mb-md-0">
+          <div class="floating-text-wrap">
+            <h1 class="numscroller" data-min='1' data-delay='2' data-max="50" data-increment='1'>50</h1>
+            <p>years of<br>success<br>at work</p>
+          </div>
+          <img src="images/year.jpg" class="img-fluid">
+        </div>
+
+        <div class="col-md-7">
+          <div class="text-title">
+            <h3>Agami</h3>
+          </div>
+          <p>A legacy of over five decades of excellence in design, delivering high-quality, affordable products, trust,
+            and customer orientation.</p>
+
+          <p>The hallmark of the past fifty-plus years is steeped in a deep sense of integrity – in the form of trust,
+            ethics, and complete transparency – showcasing total commitment and accountability.
+          </p>
+
+          <!--  <p>We so our bit for the environment too with a great focus on sustainability that is borne with the fundamental belief to build towards protecting the environment, and leave a better planet for our generations to come.</p> -->
+
+          <div>
+            <h5><b>Charity and Contribution to the local Community</b></h5>
+            <p>We do our bit for the environment too with a great focus on sustainability that is borne with the
+              fundamental belief to build towards protecting the environment, and leave a better planet for our
+              generations to come.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ticker">
+    <div class="container wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">
+      <div class="row">
+        <div class="col-md-3 number-tick wow">
+          <h2 class="numscroller" data-min='1' data-delay='2' data-max="2364" data-increment='50'>2364</h2>
+          <p>Happy customers</p>
+        </div>
+
+        <div class="col-md-3 number-tick">
+          <h2 class="numscroller" data-min='1' data-delay='2' data-max="35" data-increment='1'>35</h2>
+          <p>Acres developed till date</p>
+        </div>
+
+        <div class="col-md-3 number-tick">
+          <h2 class="numscroller" data-min='1' data-delay='2' data-max="130" data-increment='1'>130</h2>
+          <p>Commercial units</p>
+        </div>
+
+        <div class="col-md-3 number-tick">
+          <h2 class="numscroller" data-min='1' data-delay='2' data-max="2234" data-increment='10'>2234</h2>
+          <p>Residential units</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="approach">
+
+    <div class="container wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">
+      <div class="row">
+        <div class="col-md-12 text-title">
+          <h3>Agami’s <span>low impact</span> approach</h3>
+          <p>We are environmentally responsible, which is showcased in every decision we make, from our choice of
+            building materials to our building processes. We use materials and products that have a low environmental
+            impact while also being affordable, durable, readily available, and easy to maintain.</p>
+        </div>
+      </div><!-- row-end -->
+
+      <div class="row row-cols-md-4 row-cols-sm-1 ">
+        <div class="col mb-2 d-flex wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.5s">
+          <div class="card block-box">
+            <div class="card-body">
+              <h5 class="card-title">Aerated<br>Autoclaved<br>Blocks</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col mb-2 d-flex wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.6s">
+          <div class="card solar-box">
+            <div class="card-body">
+              <h5 class="card-title">Solar<br>water<br>Heaters &<br>Street Lights</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col mb-2 d-flex wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.7s">
+          <div class="card roof-box">
+            <div class="card-body">
+              <h5 class="card-title">Roof Top<br>Water<br>Harvesting<br>With Injection<br>Bore-wells</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col mb-2 d-flex wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.8s">
+          <div class="card energy-box">
+            <div class="card-body">
+              <h5 class="card-title">Energy <br>Efficient<br>Electrical<br>Systems/<br>
+                Appliances</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="col mb-2 d-flex wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.9s">
+          <div class="card rain-box">
+            <div class="card-body">
+              <h5 class="card-title">Rain<br>Water<br>Harvesting</h5>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 mb-2 d-flex remove-left-right-pad wow fadeInUp" data-wow-duration="1s" data-wow-delay="1s">
+          <div class="card water-box">
+            <div class="card-body">
+              <h5 class="card-title">Soil<br>Bio-treatment
+                of<br>Grey Water</h5>
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="col mb-2 d-flex wow fadeInUp" data-wow-duration="1s" data-wow-delay="1.1s">
+          <div class="card taps-box">
+            <div class="card-body">
+              <h5 class="card-title">Water<br>Efficient<br>Taps /<br>Delivery<br>Mechanism</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- <section class="test-sec">
+    <div class="container">
+        <div class="row">
+          <div class="text-title"><h3 >Building <span>trust</span> changing <span>lives</span></h3></div>
+        </div>
+
+        <div class="row text-center">
+           <div class="card-group">
+              <div class="card">
+                <img src="images/test/1.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+
+              <div class="card">
+                <img src="images/test/2.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+
+              <div class="card">
+                <img src="images/test/3.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+
+              <div class="card">
+                <img src="images/test/4.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+
+              <div class="card">
+                <img src="images/test/5.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+
+            </div>
+        </div>
+
+         <div class="row text-center mt-0">
+           <div class="card-group">
+              <div class="card">
+                <img src="images/test/6.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+
+              <div class="card">
+                <img src="images/test/7.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+
+              <div class="card">
+                 <div class="video-icon">
+                 <a data-fancybox href="https://www.youtube.com/watch?v=_sI_Ps7JSEk"><i class="fas fa-play"></i></a>
+               </div>
+                <img src="images/test/8.jpg" class="card-img-top" alt="...">
+              </div>
+
+              <div class="card">
+                <img src="images/test/1.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+
+              <div class="card">
+                <img src="images/test/2.jpg" class="card-img-top" alt="..." data-toggle="popover" title="Name" data-content="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s">
+              </div>
+            </div>
+        </div>
+    </div>  
+</section>
+ -->
+
+
+  <!-- <section class="vid-section">
+      <div class="container">
+          <div class="row">
+              <div class="col-md-4">
+               <div class="text-title"><h3>What <span>Our Partners</span> are Saying</h3></div>
+              </div>
+
+              <div class="col-md-8">
+                 <div class="row blog">
+                  <div class="card-test col-md-12">
+  <div id="carouselExampleControls" class="carousel slide" data-ride="carousel" data-interval="100000">
+    <div class="w-100 carousel-inner" role="listbox">
+      <div class="carousel-item active">
+        <div class="carousel-caption">
+          <div class="row">
+            <div class="col-sm-3">
+              <img src="http://via.placeholder.com/200x200" alt="" class=" img-fluid"/>
+            </div>
+            <div class="col-sm-9">
+              <h3>Gives me hope</h3>
+              <small>I bought a house here because of the trust, good reputation and quality they deliever.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="carousel-caption">
+          <div class="row">
+            <div class="col-sm-3">
+              <img src="http://via.placeholder.com/200x200" alt="" class=" img-fluid">
+            </div>
+            <div class="col-sm-9">
+              <h3>Gives me hope</h3>
+              <small>the building has good amenities and connectivity</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="carousel-caption">
+          <div class="row">
+            <div class="col-sm-3">
+              <img src="http://via.placeholder.com/200x200" alt="" class=" img-fluid">
+            </div>
+            <div class="col-sm-9">
+               <h3>Gives me hope</h3>
+              <small>affordable housing with good services than what we expected.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="float-right navi">
+    <a class="" href="#carouselExampleControls" role="button" data-slide="prev">
+      <span class="carousel-control-prev-icon ico" aria-hidden="true"></span>
+      <span class="sr-only">Previous</span>
+    </a>
+    <a class="" href="#carouselExampleControls" role="button" data-slide="next">
+      <span class="carousel-control-next-icon ico" aria-hidden="true"></span>
+      <span class="sr-only">Next</span>
+    </a>
+    </div>
+  </div>
+</div>
+               
+            </div>
+              </div>
+          </div>
+      </div> 
+</section> -->
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8 footer-menu">
+          <ul>
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="what-we-do.html">What we do</a></li>
+            <li><a href="approach.html">Our Approach</a></li>
+            <!--<li><a href="projects.html">Projects</a></li>-->
+            <li><a href="team.html">Team</a></li>
+            <li><a href="contact.html">Reach Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 footer-menu">
+          <ul class="float-right">
+            <li class="nav-item"><a class="nav-link " href="https://www.facebook.com/agamirealty"><i
+                  class="fab fa-facebook-f"></i></a></li>
+            <li class="nav-item"><a class="nav-link " href="https://www.instagram.com/agamirealty/"><span
+                  class="fab fa-instagram"></span></a></li>
+            <!--  <li class="nav-item"><a class="nav-link " href="#"><span class="fab fa-youtube"></span></a></li> -->
+            <li class="nav-item"><a class="nav-link " href="https://www.linkedin.com/company/agami-realty"><span
+                  class="fab fa-linkedin"></span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <footer style="background-color: #000">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 text-center p-2">
+          <p style="color: #fff; font-size: 14px;">© Copyright Agami Realty. All Rights Reserved</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- <div class="close">&times;</div> -->
+  <!-- <div id="login-popup" class="login-popup"> -->
+
+
+  <div id="login-popup" class="login-popup popup-overlay">
+    <div class="popup-container">
+      <div class="popup-header">
+        <div class="popup-logo">
+          <p>Agami <span class="mob-col-logo">Eternity</span></p>
+        </div>
+        <div class="close">&times;</div>
+      </div>
+
+      <a class="redirect" href="https://agamirealty.com/agamieternity/" target="_blank">
+        <img src="images2/popup-new.png" alt="Agami Eternity Residence" class="popup-image">
+
+      <div class="popup-details">
+        <div class="lt-pop-bottom">
+          <p class="lt-pop-bottom-sub">Step into</p>
+          <p class="lt-pop-bottom-title">A Masterpiece </p>
+        </div>
+        <p class="popup-button">2.5 and 3 Bed Luxury Residences. Starting from &#8377;3.73 CR+</p>
+      </div>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const loginPopup = document.querySelector(".login-popup");
+    const close = document.querySelector(".close");
+
+    window.addEventListener("load", function () {
+
+      showPopup();
+    })
+
+    function showPopup() {
+      const timeLimit = 1 // seconds;
+      let i = 0;
+      const timer = setInterval(function () {
+        i++;
+        if (i == timeLimit) {
+          clearInterval(timer);
+          loginPopup.classList.add("show");
+        }
+        //console.log(i)
+      }, 1000);
+    }
+
+    function Downloadbtn() {
+      loginPopup.classList.add("show");
+    }
+
+    close.addEventListener("click", function () {
+      loginPopup.classList.remove("show");
+    })
+  </script>
+
+
+  <!-- The Modal -->
+  <!-- <div class="modal" id="myModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+      
+        
+        <div class="modal-header">
+          <h4 class="modal-title">Enquiry Form</h4>
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+        </div>
+        
+        
+        <div class="modal-body">
+         <script src='http://trkr.scdn1.secure.raxcdn.com/t/forms/5fa28105c825616dd8092d51/5fa3fd7cc8256105f5d3b35a.js' data-form-id='5fa3fd7cc8256105f5d3b35a'></script>
+
+        </div>
+        
+       
+        <div class="modal-footer">
+          <button type="button" class="btn btn-danger" data-dismiss="modal">Close</button>
+        </div>
+        
+      </div>
+    </div>
+  </div> -->
+
+
+
+
+  <!-- <div class="container" style="display: none;" id="hidden-content">
+    <div class="row">
+      <div class="col-lg-12 col-lg-offset-2">
+      <script src='http://trkr.scdn1.secure.raxcdn.com/t/forms/5fa28105c825616dd8092d51/5fa3fd7cc8256105f5d3b35a.js' data-form-id='5fa3fd7cc8256105f5d3b35a'></script>
+
+      </div>
+
+    </div>
+
+  </div> -->
+
+  <!-- Optional JavaScript -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous">
+    </script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src='https://trkr.scdn1.secure.raxcdn.com/t/5f9bf5c84443ae45b218b27c.js'></script>
+
+  <script src="js/numscroller-1.0.js"></script>
+  <script src="js/wow.min.js"></script>
+  <!--  <script src="js/jquery.fancybox.min.js"></script> -->
+  <script src="https://kit.fontawesome.com/408d5dacd7.js" crossorigin="anonymous"></script>
+  <script type="text/javascript" src="js/player.js"></script>
+  <!-- <script src="https://code.tidio.co/wmcghqd1cbveeq9sksnvn83symgixbnu.js" async></script> -->
+  <script>
+    new WOW().init();
+    $(document).ready(function () {
+      $('[data-toggle="popover"]').popover({
+        placement: 'top',
+        trigger: 'hover'
+      });
+    });
+  </script>
+
+  <script>
+    // optional
+    $('#blogCarousel').carousel({
+      interval: 5000
+    });
+  </script>
+
+  <script type="text/javascript">
+    $(window).on('load', function () {
+      $('#myModal').modal('show');
+    });
+  </script>
+
+</body>
+
+</html>

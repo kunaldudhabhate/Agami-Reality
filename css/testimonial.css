@@ -1,0 +1,45 @@
+.card-test-test {
+  margin: 0 auto;
+}
+.card-test .carousel-item {
+  height: 200px;
+}
+.card-test .carousel-caption {
+  padding: 0;
+  right: 0;
+  left: 0;
+  color: #3d3d3d;
+}
+.card-test .carousel-caption h3 {
+  color: #3d3d3d;
+  margin-top: 30px;
+}
+.card-test .carousel-caption p {
+  line-height: 30px;
+}
+
+.card-test .carousel-item {
+  margin-top: 30px;
+}
+.card-test .carousel-caption .col-sm-3 {
+  display: flex;
+  align-items: center;
+}
+.card-test .carousel-caption .col-sm-9 {
+  text-align: left;
+}
+.navi a {
+    text-decoration:none;
+}
+a > .ico {
+    background-color: grey;
+    padding: 10px;
+    
+}
+a:hover > .ico {
+    background-color: #666;
+}
+
+.test-top{
+  padding-top: 20px;
+}

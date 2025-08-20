@@ -1,0 +1,67 @@
+@font-face {
+    font-family: 'HelveticaRounded LT Bold';
+    src: url('web_fonts/Helvetica Rounded LT Bold.eot'); /* IE9 Compat Modes */
+    src: url('web_fonts/Helvetica Rounded LT Bold.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+        url('web_fonts/Helvetica Rounded LT Bold.woff') format('woff'), /* Modern Browsers */
+        url('web_fonts/Helvetica Rounded LT Bold.ttf')  format('truetype'), /* Safari, Android, iOS */
+        url('web_fonts/Helvetica Rounded LT Bold.svg#eb2faf9882c80e078d3357a447cffa9d') format('svg'); /* Legacy iOS */
+
+    font-style:   normal;
+    font-weight:  700;
+}
+@font-face {
+    font-family: 'HelveticaNeue LT 55 Roman';
+    src: url('web_fonts/Helvetica LT 55 Roman.eot'); /* IE9 Compat Modes */
+    src: url('web_fonts/Helvetica LT 55 Roman.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+        url('web_fonts/Helvetica LT 55 Roman.woff') format('woff'), /* Modern Browsers */
+        url('web_fonts/Helvetica LT 55 Roman.ttf')  format('truetype'), /* Safari, Android, iOS */
+        url('web_fonts/Helvetica LT 55 Roman.svg#5d5952f345eeefaffa950715d8bb5ca0') format('svg'); /* Legacy iOS */
+
+    font-style:   normal;
+    font-weight:  400;
+}
+@font-face {
+    font-family: 'Helvetica LT Light';
+    src: url('web_fonts/Helvetica LT Light.eot'); /* IE9 Compat Modes */
+    src: url('web_fonts/Helvetica LT Light.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+        url('web_fonts/Helvetica LT Light.woff') format('woff'), /* Modern Browsers */
+        url('web_fonts/Helvetica LT Light.ttf')  format('truetype'), /* Safari, Android, iOS */
+        url('web_fonts/Helvetica LT Light.svg#bff634628a4a7d8265c5ceffd3cd82fc') format('svg'); /* Legacy iOS */
+
+    font-style:   normal;
+    font-weight:  200;
+}
+@font-face {
+    font-family: 'HelveticaNeue LT 45 Light';
+    src: url('web_fonts/Helvetica LT 45 Light.eot'); /* IE9 Compat Modes */
+    src: url('web_fonts/Helvetica LT 45 Light.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+        url('web_fonts/Helvetica LT 45 Light.woff') format('woff'), /* Modern Browsers */
+        url('web_fonts/Helvetica LT 45 Light.ttf')  format('truetype'), /* Safari, Android, iOS */
+        url('web_fonts/Helvetica LT 45 Light.svg#45bc7c2527995e802c5928305d5a79ce') format('svg'); /* Legacy iOS */
+
+    font-style:   normal;
+    font-weight:  200;
+}
+@font-face {
+    font-family: 'HelveticaNeue LT 25 UltLight';
+    src: url('web_fonts/Helvetica LT 25 Ultra Light.eot'); /* IE9 Compat Modes */
+    src: url('web_fonts/Helvetica LT 25 Ultra Light.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+        url('web_fonts/Helvetica LT 25 Ultra Light.woff') format('woff'), /* Modern Browsers */
+        url('web_fonts/Helvetica LT 25 Ultra Light.ttf')  format('truetype'), /* Safari, Android, iOS */
+        url('web_fonts/Helvetica LT 25 Ultra Light.svg#9268617763849eb1d843c83fa62932c7') format('svg'); /* Legacy iOS */
+
+    font-style:   normal;
+    font-weight:  200;
+}
+
+
+
+@font-face {
+  font-family: 'HelveticaNeueLTStd-Bd';
+  src: url('web_fonts/HelveticaNeueLTStd-Bd.eot?#iefix') format('embedded-opentype'),
+      url('web_fonts/HelveticaNeueLTStd-Bd.woff') format('woff'),
+      url('web_fonts/HelveticaNeueLTStd-Bd.ttf')  format('truetype'),
+      url('web_fonts/HelveticaNeueLTStd-Bd.svg#HelveticaNeueLTStd-Bd') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
